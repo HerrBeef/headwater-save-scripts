@@ -1,0 +1,6 @@
+name: Example Unreal Game
+files:
+  - "<winLocalAppData>/ExampleUnrealGame/Saved/SaveGames/**/*"
+  - "<winLocalAppData>/ExampleUnrealGame/Saved/Config/**/*"
+  - "<xdgData>/ExampleUnrealGame/Saved/SaveGames/**/*"
+  - "<home>/.local/share/ExampleUnrealGame/Saved/**/*"

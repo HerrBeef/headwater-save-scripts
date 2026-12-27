@@ -1,0 +1,9 @@
+name: Example Generic Game
+files:
+  - "<home>/.local/share/ExampleGenericGame/saves/**/*"
+  - "<xdgConfig>/ExampleGenericGame/**/*.sav"
+  - "<home>/.ExampleGenericGame/saves/**/*"
+  - "<winAppData>/ExampleGenericGame/saves/**/*"
+  - "<winLocalAppData>/ExampleGenericGame/saves/**/*"
+  - "<winDocuments>/My Games/ExampleGenericGame/**/*"
+  - "<home>/Library/Application Support/ExampleGenericGame/saves/**/*"

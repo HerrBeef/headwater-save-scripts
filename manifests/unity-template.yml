@@ -1,0 +1,6 @@
+name: Example Unity Game
+files:
+  - "<xdgConfig>/unity3d/ExampleCompany/ExampleUnityGame/**/*"
+  - "<xdgData>/ExampleUnityGame/saves/**/*"
+  - "<winLocalAppData>Low/ExampleCompany/ExampleUnityGame/**/*"
+  - "<home>/Library/Application Support/unity.ExampleCompany.ExampleUnityGame/**/*"
