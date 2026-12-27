@@ -1,7 +1,7 @@
 # Headwater Save Scripts
 
 Community-contributed save game detection scripts and manifests for the
-[Headwater](https://github.com/HerrBeef/drop) game distribution platform.
+[Headwater](https://github.com/HerrBeef/headwater) game distribution platform.
 
 ## What's Here
 
